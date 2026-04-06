@@ -1,0 +1,10 @@
+settings:
+  digits: 3
+  itemformat: yaml
+  parent: SYS
+  prefix: HRD
+  sep: ''
+attributes:
+  defaults:
+    doc:
+      title: 'Hardware reqs (electrical components)'
